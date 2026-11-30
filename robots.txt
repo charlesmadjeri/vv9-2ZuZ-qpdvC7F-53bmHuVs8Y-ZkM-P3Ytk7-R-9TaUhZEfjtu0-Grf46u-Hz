@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://charlesmadjeri.github.io/vv9-2ZuZ-qpdvC7F-53bmHuVs8Y-ZkM-P3Ytk7-R-9TaUhZEfjtu0-Grf46u-Hz/sitemap-index.xml
